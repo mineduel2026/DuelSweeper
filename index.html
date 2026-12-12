@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Duel Sweeper</title>
+<meta name="claude:search" content="เกมไมน์สวีปเปอร์ 1 ต่อ 1 สไตล์นีออนอวกาศ เล่นกับบอท 5 ระดับ หรือเล่นกับเพื่อนบนเครื่องเดียว ผลัดกันเปิดช่อง โดนระเบิดหรือเวลาหมดแพ้ มีนาฬิกาแบบหมากรุกแสดงเสี้ยววินาที คล้าย Minesweeper แบบแข่งกัน">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="t0">
+<canvas id="sky"></canvas>
+<div class="hud" id="hud"><button class="hb" id="hli" type="button" aria-label="Login"></button><button class="hb" id="hth" type="button" aria-label="Theme"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button><button class="hb" id="hlg" type="button" aria-label="Language">EN</button><button class="hb" id="hsn" type="button" aria-label="Sound"></button></div>
+<div class="wrap" id="wr">
+  <div class="pl c1" id="p1"><button class="eb" data-p="1" type="button" aria-label="Emoji">😀</button><div class="top"><span class="name" id="n1">ผู้เล่น 2</span><span id="i1">-</span></div><div class="clock" id="k1">60.00</div><div class="bar"><i id="b1"></i></div></div>
+  <div class="banner" id="bn"></div>
+  <div class="board" id="bd"></div>
+  <div class="tools"><div class="tl"><button class="tg mn" id="mn" type="button">เมนู</button><button class="tg" id="ht" type="button" aria-label="Hint"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.7.6 1 1.3 1 2.1h5c0-.8.3-1.5 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="hc">3</b></button></div><button class="fb" id="fl" type="button" aria-label="โหมดธง"><svg viewBox="0 0 24 24" width="32" height="32"><path d="M6 3v18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M7 4l12 4.5L7 13z" fill="#f472b6"/></svg></button><div class="tr"><span id="st"></span><span id="mc"></span></div></div>
+  <div class="pl c0" id="p0"><button class="eb" data-p="0" type="button" aria-label="Emoji">😀</button><div class="top"><span class="name" id="n0">ผู้เล่น 1</span><span id="i0">-</span></div><div class="clock" id="k0">60.00</div><div class="bar"><i id="b0"></i></div></div>
+</div>
+<div class="ov" id="ov"><div class="card" id="cd"></div></div>
+<div id="ep"><button type="button">👍</button><button type="button">😮</button><button type="button">😂</button><button type="button">😈</button><button type="button">🔥</button></div><div id="cdn"></div><button id="vb" type="button">ดูกระดาน</button><button id="rp" type="button">ผลการแข่ง</button>
+<script src="script.js"></script>
+</body>
+</html>
